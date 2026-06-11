@@ -4,7 +4,10 @@ from dotenv import load_dotenv
 import os
 
 # Load environment variables from .env
-load_dotenv(dotenv_path=os.path.join("..", "..", "env_site", ".env"))
+#load_dotenv(dotenv_path=os.path.join("..", "..", "env_site", ".env"))
+load_dotenv()
+
+groq_api_key = os.getenv("GROQ_API_KEY")
 print("Loaded GROQ_API_KEY:", os.getenv("GROQ_API_KEY"))
 
 # Get Groq API key from .env
