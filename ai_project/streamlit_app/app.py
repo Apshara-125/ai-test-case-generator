@@ -8,6 +8,7 @@ import os
 load_dotenv()
 
 groq_api_key = os.getenv("GROQ_API_KEY")
+st.write("Key Loaded:", bool(groq_api_key))
 print("Loaded GROQ_API_KEY:", os.getenv("GROQ_API_KEY"))
 
 # Get Groq API key from .env
